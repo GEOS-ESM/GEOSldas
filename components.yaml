@@ -29,7 +29,7 @@ NCEP_Shared:
 GMAO_Shared:
   local: ./src/Shared/@GMAO_Shared
   remote: ../GMAO_Shared.git
-  tag: v3.0.2
+  tag: v3.0.6
   sparse: ./config/GMAO_Shared.sparse
   develop: main
 
@@ -63,6 +63,6 @@ GEOSldas_GridComp:
 GEOSgcm_GridComp:
   local: ./src/Components/@GEOSgcm_GridComp
   remote: ../GEOSgcm_GridComp.git
-  branch: develop
+  branch: feature/wjiang/macos_nag
   sparse: ./config/GEOSgcm_GridComp_ldas.sparse
   develop: develop
