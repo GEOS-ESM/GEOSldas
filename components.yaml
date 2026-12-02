@@ -11,8 +11,7 @@ env:
 cmake:
   local: ./@cmake
   remote: ../ESMA_cmake.git
-  #branch: feature/wjiang/macos_nag
-  tag: v4.41.0
+  tag: v5.28.0
   develop: develop
 
 ecbuild:
@@ -30,9 +29,7 @@ NCEP_Shared:
 GMAO_Shared:
   local: ./src/Shared/@GMAO_Shared
   remote: ../GMAO_Shared.git
-  branch: feature/mathomp4/nag-fixes
-  #branch: main
-  #tag: v3.0.2
+  tag: v3.0.6
   sparse: ./config/GMAO_Shared.sparse
   develop: main
 
